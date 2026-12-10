@@ -32,44 +32,63 @@
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://yellowbin.com.my/#organization",
-        "name": "Yellow Bin",
-        "url": "https://yellowbin.com.my/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://yellowbin.com.my/favicon_io/android-chrome-512x512.png"
-        },
-        "description": "Yellow Bin is Malaysia's leading textile recycling social enterprise, collecting recyclables across Selangor, KL, Melaka and Johor.",
-        "foundingLocation": "Johor Bahru, Malaysia",
-        "areaServed": ["Selangor", "Kuala Lumpur", "Melaka", "Johor"],
-        "knowsAbout": ["Textile Recycling", "Environmental Conservation", "Charity", "Community Service"],
-        "sameAs": []
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://yellowbin.com.my/#organization",
+      "name": "Yellow Bin",
+      "url": "https://yellowbin.com.my/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://yellowbin.com.my/favicon_io/android-chrome-512x512.png"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://yellowbin.com.my/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "About",
-            "item": "https://yellowbin.com.my/about.html"
-          }
-        ]
+      "description": "Yellow Bin is a textile recycling social enterprise based in Johor Bahru. Ashoka Group Sdn. Bhd., part of the wider Amitabha Group, runs the programme. Through community collection bins, residents can donate clothing and help fund charitable work in Malaysia.",
+      "foundingLocation": "Johor Bahru, Malaysia",
+      "areaServed": [
+        "Selangor",
+        "Kuala Lumpur",
+        "Melaka",
+        "Johor"
+      ],
+      "knowsAbout": [
+        "Textile Recycling",
+        "Environmental Conservation",
+        "Charity",
+        "Community Service"
+      ],
+      "sameAs": [],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Ashoka Group",
+        "legalName": "Ashoka Group Sdn. Bhd.",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Amitabha Group"
+        }
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yellowbin.com.my/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://yellowbin.com.my/about.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800;900&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -411,9 +430,7 @@
           <h1 style="font-family:'League Spartan',sans-serif;font-weight:900;font-size:clamp(2.8rem,5.5vw,4.8rem);letter-spacing:-0.04em;color:white;line-height:1.0;margin-bottom:24px;">
             <span data-i18n="hero-h1-line1">Together We'll</span><br/><span data-i18n="hero-h1-line2">Make a</span><br/><span data-i18n="hero-h1-accent" style="color:#FFDD00;">Difference.</span>
           </h1>
-          <p data-i18n="hero-sub" style="font-family:'Quicksand',sans-serif;font-size:1.05rem;line-height:1.75;color:rgba(255,255,255,0.6);max-width:480px;margin-bottom:36px;">
-            Yellow Bin started with a simple belief: recycling should be easy, accessible, and meaningful for every Malaysian. Today, we're one of the country's leading textile recycling networks.
-          </p>
+          <p data-i18n="hero-sub" style="font-family:'Quicksand',sans-serif;font-size:1.05rem;line-height:1.75;color:rgba(255,255,255,0.6);max-width:480px;margin-bottom:36px;">Yellow Bin is a textile recycling social enterprise based in Johor Bahru. Ashoka Group Sdn. Bhd., part of the wider Amitabha Group, runs the programme. Through community collection bins, residents can donate clothing and help fund charitable work in Malaysia.</p>
           <div style="display:flex;flex-wrap:wrap;gap:12px;">
             <a href="#who-we-are" class="btn-primary" style="font-size:0.95rem;padding:13px 26px;">
               <span data-i18n="hero-btn-story">Our Story</span>
@@ -1143,3 +1160,4 @@ setTimeout(autoTranslateByBrowser, 1000);
 
 </body>
 </html>
+
