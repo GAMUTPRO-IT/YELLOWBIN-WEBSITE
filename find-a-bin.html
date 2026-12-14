@@ -196,7 +196,8 @@
     /* ── Interactive Map ── */
     #map-wrapper {
       display: grid;
-      grid-template-columns: 320px 1fr;
+      grid-template-columns: 320px minmax(0, 1fr);
+      grid-template-rows: minmax(0, 1fr);
       border-radius: 20px;
       overflow: hidden;
       box-shadow: 0 8px 40px rgba(74,74,68,0.1), 0 1px 0 rgba(208,208,217,0.5);
@@ -211,6 +212,8 @@
     #map-panel { position: relative; }
     #leaflet-map { width: 100%; height: 100%; }
     #locations-panel {
+      min-height: 0;
+      overflow: hidden;
       background: white;
       display: flex;
       flex-direction: column;
@@ -255,7 +258,8 @@
     .filter-chip:hover { border-color: #FFDD00; color: #545454; }
     .filter-chip.active { background: #FFDD00; border-color: #FFDD00; color: #545454; font-weight: 700; }
     #loc-list {
-      flex: 1;
+      min-height: 0;
+      flex: 1 1 0;
       overflow-y: auto;
       padding: 8px 0;
       scrollbar-width: thin;
@@ -441,7 +445,7 @@
             <button class="filter-chip" data-area="Kulai">Kulai</button>
           </div>
           <div class="loc-count" id="loc-count">Showing all locations</div>
-          <div id="loc-list"></div>
+          <div id="loc-list" role="region" aria-label="Yellow Bin locations" tabindex="0"></div>
         </div>
 
         <!-- Leaflet map -->
